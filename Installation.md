@@ -1,6 +1,6 @@
 # Installation
 
-To install MineControlCli, you can build it from source (see [BUILD.md](BUILD.md) for more information), download the
+To install MineControlCli, you can build it from source (see [BUILD.md](https://github.com/andre-carbajal/mine-control-cli/blob/main/BUILD.md) for more information), download the
 latest release from our [GitHub Releases page](https://github.com/andre-carbajal/mine-control-cli/releases), or use the
 installers/scripts according to your operating system:
 
